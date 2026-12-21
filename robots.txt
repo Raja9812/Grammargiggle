@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://Raja9812.github.io/Grammargiggle/sitemap.xml

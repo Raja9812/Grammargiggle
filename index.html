@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrammarGiggle — Funny Puns That Teach You Grammar | Grammar Test, IELTS Practice & Tenses Game</title>
+<meta name="description" content="Learn English grammar through funny puns. Every pun comes with a simple why-it-works explanation, plus grammar lessons, vocabulary cards, a grammar test, IELTS practice and a tenses game, grammar articles, reader comments and article submissions.">
+<meta name="keywords" content="grammar puns, funny puns, english grammar, grammar test, IELTS practice, tenses game, vocabulary, homophones">
+<link rel="canonical" href="https://Raja9812.github.io/Grammargiggle/">
+<meta property="og:title" content="GrammarGiggle — Funny Puns That Teach You Grammar">
+<meta property="og:description" content="Puns with why-it-works grammar explanations, lessons, vocab cards, grammar test, IELTS practice and a tenses game and grammar articles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://Raja9812.github.io/Grammargiggle/">
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#fff8ec;color:#222;line-height:1.55}
+header{background:linear-gradient(135deg,#ffcf5c,#ff8a5c);padding:28px 18px;text-align:center}
+header h1{margin:0;font-size:2.4rem}header p{margin:6px 0 0;font-size:1.1rem}
+nav{background:#222;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;padding:8px;position:sticky;top:0;z-index:9}
+nav a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:20px;font-weight:600}nav a:hover{background:#ff8a5c}
+main{max-width:1000px;margin:auto;padding:20px 16px 60px}
+section{background:#fff;border-radius:16px;padding:22px;margin:22px 0;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+h2{margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{border:2px solid #ffe1b3;border-radius:14px;padding:16px;background:#fffdf7}
+.why{background:#eef7ff;border-left:4px solid #4a90d9;padding:10px 12px;border-radius:8px;margin-top:10px;font-size:.95rem}
+button{background:#ff8a5c;color:#fff;border:0;padding:10px 18px;border-radius:24px;font-weight:700;cursor:pointer;margin:6px 4px 6px 0}
+button:hover{background:#f06f3a}button.opt{display:block;width:100%;text-align:left;background:#f4f4f4;color:#222;border:2px solid #ddd}
+button.opt.correct{background:#d9f5d9;border-color:#3a3}button.opt.wrong{background:#ffd9d9;border-color:#c33}
+.flip{cursor:pointer;text-align:center;font-size:1.3rem;font-weight:700;min-height:110px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.flip small{font-size:.95rem;font-weight:400}
+.bar{background:#eee;border-radius:20px;height:18px;overflow:hidden}.bar>div{background:linear-gradient(90deg,#ffb84d,#ff8a5c);height:100%;transition:width .4s}
+.badge{display:inline-block;background:#222;color:#ffcf5c;padding:4px 12px;border-radius:16px;font-weight:700}
+textarea{width:100%;min-height:140px;border-radius:10px;border:2px solid #ddd;padding:10px;font:inherit}
+input,select{width:100%;padding:10px;border-radius:10px;border:2px solid #ddd;font:inherit;margin:4px 0 12px}
+label{font-weight:700}.adminbox{border:2px dashed #ff8a5c;border-radius:14px;padding:16px;background:#fff7ea}
+.toolbar button{padding:6px 12px}.tag{display:inline-block;background:#eef7ff;border-radius:12px;padding:2px 10px;margin:2px;font-size:.85rem}
+.article-body h3{margin-bottom:4px}.hidden{display:none}button.ghost{background:#eee;color:#222}button.danger{background:#c33}
+.comment{border-top:1px solid #ffe1b3;padding:10px 0}.comment small{color:#777}.note{background:#fff3d6;border-left:4px solid #ffb84d;padding:10px 12px;border-radius:8px}
+footer{text-align:center;padding:24px;color:#666}.celebrate{font-size:1.4rem;font-weight:800;color:#e0651f}
+</style>
+</head>
+<body>
+<header><h1>😄 GrammarGiggle</h1><p>Grammar made simple, puns made fun — and every pun teaches you something.</p></header>
+<nav>
+<a href="#puns">🎭 Puns</a><a href="#lessons">📚 Lessons</a><a href="#vocab">🃏 Vocab</a>
+<a href="#grammar-test">📝 Grammar Test</a><a href="#ielts">🌍 IELTS</a><a href="#tenses-game">🎮 Tenses Game</a><a href="#articles">📰 Articles</a><a href="#write">✍️ Write</a><a href="#admin">🔐 Admin</a>
+</nav>
+<main>
+
+<section id="puns"><h2>🎭 Pun Collections — with “Why It Works”</h2>
+<p>Most pun sites just list jokes. Here every pun explains the grammar behind the laugh.</p>
+<div class="grid" id="punGrid"></div>
+<button onclick="shufflePun()">🌟 Pun of the Day — Shuffle</button><p id="punDay" class="celebrate"></p></section>
+
+<section id="lessons"><h2>📚 Grammar Lessons</h2><div class="grid">
+<div class="card"><h3>Homophones</h3><p>Words that sound the same but mean different things: <b>pear / pair</b>, <b>rain / reign</b>, <b>shore / sure</b>. Puns love them because your ear hears one word and your brain finds another.</p></div>
+<div class="card"><h3>Their / There / They’re</h3><p><b>Their</b> = belongs to them. <b>There</b> = a place. <b>They’re</b> = they are. “They’re putting their books over there.”</p></div>
+<div class="card"><h3>Apostrophes: Its vs It’s</h3><p><b>It’s</b> = it is. <b>Its</b> = belongs to it. “It’s raining, and the cat lost its toy.”</p></div>
+<div class="card"><h3>Double Meanings</h3><p>One word, two meanings: a <b>novel</b> idea (new / a book), a river <b>bank</b> (side / money place), electric <b>current</b> / water current.</p></div>
+<div class="card"><h3>Present Simple vs Continuous</h3><p>Routine: “She <b>plays</b> daily.” Happening now: “She <b>is playing</b> now.” Look for time words: always, usually vs now, today.</p></div>
+<div class="card"><h3>Past Simple vs Present Perfect</h3><p>Finished time: “I <b>saw</b> it yesterday.” Experience/result: “I <b>have seen</b> it before.”</p></div>
+</div></section>
+
+<section id="vocab"><h2>🃏 Vocabulary Flip Cards</h2><p>Tap a card to flip it.</p><div class="grid" id="vocabGrid"></div></section>
+
+<section id="grammar-test"><h2>📝 Grammar Test</h2>
+<p>10 multiple-choice questions. Choose an answer, read the explanation, and get your score at the end.</p>
+<div id="gtBox"><button onclick="startGrammarTest()">Start Grammar Test</button></div></section>
+
+<section id="ielts"><h2>🌍 IELTS Practice Test</h2>
+<p><b>Practice only — not official IELTS.</b> IELTS-style Reading/Listening questions in text form, a Writing task with timer, and Speaking topics. Band guidance below is an estimate to help you practise, not an official score.</p>
+<h3>Reading (text)</h3><div class="card"><p><b>Passage:</b> “City libraries now lend more than books. Members can borrow tools, seeds and musical instruments. Librarians say this saves families money and reduces waste, because one drill shared by fifty homes replaces fifty drills bought and rarely used.”</p>
+<p><b>Q1.</b> According to the passage, sharing tools mainly helps by…</p><div id="ieltsQ1"></div>
+<p><b>Q2.</b> True / False / Not Given: “Libraries charge members for borrowing seeds.”</p><div id="ieltsQ2"></div>
+<p id="ieltsScore"></p></div>
+<h3>Writing Task 2 — with timer</h3><div class="card">
+<p><b>Prompt:</b> Some people think children should learn a foreign language at primary school. To what extent do you agree or disagree? Write at least 250 words.</p>
+<p>⏱️ Time left: <b id="ieltsTimer">40:00</b> &nbsp; Words: <b id="ieltsWords">0</b></p>
+<button onclick="startIeltsTimer()">Start 40-min Timer</button>
+<textarea id="ieltsEssay" placeholder="Write your essay here..." oninput="countWords()"></textarea>
+<p><b>Band estimate guidance:</b> Band 6 = ideas clear but errors sometimes block meaning. Band 7 = well organised, range of vocabulary/grammar, errors rarely block meaning. Band 8 = wide range, precise, rare errors. Self-check: Did you answer all parts? Paragraphs with topic sentences? Linking words? Range of sentence types?</p></div>
+<h3>Speaking Topics</h3><div class="card"><p id="speakingTopic">Tap for a topic. Speak for 1–2 minutes.</p>
+<button onclick="nextSpeaking()">New Speaking Topic</button>
+<p>Part 1 style: short answers about you. Part 2 style: talk 1–2 minutes on the topic. Part 3 style: discuss wider ideas.</p></div></section>
+
+<section id="tenses-game"><h2>🎮 Grammar and Tenses Game</h2>
+<p>Answer tense questions to earn points. Level up as your points grow — higher levels unlock harder questions. 3 lives, streak bonus, progress saved in your browser.</p>
+<p><span class="badge" id="gameLevel">Level 1 · Beginner</span> ⭐ Points: <b id="gamePoints">0</b> · 🔥 Streak: <b id="gameStreak">0</b> · ❤️ Lives: <b id="gameLives">3</b></p>
+<div class="bar"><div id="gameBar" style="width:0%"></div></div><p id="gameNext"></p>
+<div id="gameBox"><button onclick="startGame()">▶ Start Game</button> <button onclick="resetGame()">Reset Saved Score</button></div>
+<p id="gameMsg" class="celebrate"></p></section>
+
+
+<section id="articles"><h2>📰 Articles</h2>
+<p>Grammar, puns, vocabulary, IELTS and tenses articles. Read, <b>comment</b>, or <a href="#write">write your own article</a> for GrammarGiggle.</p>
+<label>Filter by category</label>
+<select id="articleFilter" onchange="renderArticles()"><option value="">All categories</option><option>Grammar</option><option>Puns</option><option>Vocabulary</option><option>IELTS</option><option>Tenses</option></select>
+<div class="grid" id="articleGrid"></div>
+<div id="articleReader"></div></section>
+
+<section id="write"><h2>✍️ Write for GrammarGiggle</h2>
+<p>Viewers can publish articles too! Write yours below and submit it. The admin reviews every submission — approved articles appear in Articles above with your name as author.</p>
+<p class="note"><b>Honest note:</b> this is a static site, so your submission is saved in <b>this browser</b> and goes to the admin moderation queue here. To make it permanent for every visitor and Google, click <b>Download my submission JSON</b> after submitting and send that file to the admin / Muse, who can commit it to the GitHub repo. Shared comments and submissions for all visitors need a backend or comments service (e.g. Giscus/GitHub Discussions or Firebase) — that is the next upgrade.</p>
+<label>Your name (shown as author)</label><input id="subName" placeholder="e.g. Ayesha K.">
+<label>Article title</label><input id="subTitle" placeholder="e.g. 10 Food Puns That Teach Homophones">
+<label>Category</label><select id="subCategory"><option>Grammar</option><option>Puns</option><option>Vocabulary</option><option>IELTS</option><option>Tenses</option></select>
+<label>Excerpt (short summary)</label><input id="subExcerpt" placeholder="One or two sentences...">
+<label>Tags (comma separated)</label><input id="subTags" placeholder="puns, homophones">
+<div class="toolbar"><b>Formatting:</b>
+<button type="button" onclick="subMdInsert('## ','')">Heading</button>
+<button type="button" onclick="subMdInsert('**','**')">Bold</button>
+<button type="button" onclick="subMdInsert('*','*')">Italic</button>
+<button type="button" onclick="subMdInsert('- ','')">List item</button></div>
+<label>Article body (markdown-lite: ## heading, **bold**, *italic*, - list)</label>
+<textarea id="subBody" style="min-height:200px" placeholder="## Start with a hook&#10;Write your article here..."></textarea>
+<button onclick="submitViewerArticle()">📨 Submit for Review</button>
+<button class="ghost" onclick="exportMySubmission()">⬇ Download my submission JSON</button>
+<p id="subMsg" class="celebrate"></p><div id="subPreview"></div>
+</section>
+
+<section id="admin"><h2>🔐 Admin — Write Articles</h2>
+<div class="adminbox">
+<p><b>Admin only.</b> Enter the admin passcode to write, edit and publish articles. Articles you publish appear in the Articles section above and are saved in this browser. To make an article permanent for Google, use <b>Export JSON</b> or <b>Download article HTML</b> and send/commit it to the GitHub repo.</p>
+<div id="adminLogin">
+<label>Admin passcode</label>
+<input type="password" id="adminPass" placeholder="Enter admin passcode" onkeydown="if(event.key==='Enter')adminLogin()">
+<button onclick="adminLogin()">Unlock Admin</button><p id="adminMsg"></p>
+</div>
+<div id="adminPanel" class="hidden">
+<p><span class="badge">Admin unlocked</span> <button class="ghost" onclick="adminLogout()">Lock Admin</button></p>
+<h3>✍️ Article Editor</h3>
+<input type="hidden" id="artId">
+<label>Author (blank = GrammarGiggle)</label><input id="artAuthor" placeholder="Author name">
+<label>Title</label><input id="artTitle" placeholder="e.g. Their, There and They're — Never Mix Them Again">
+<label>Category</label><select id="artCategory"><option>Grammar</option><option>Puns</option><option>Vocabulary</option><option>IELTS</option><option>Tenses</option></select>
+<label>Excerpt (short summary for cards and Google)</label><input id="artExcerpt" placeholder="One or two sentences...">
+<label>Tags (comma separated)</label><input id="artTags" placeholder="homophones, apostrophes, exam tips">
+<div class="toolbar"><b>Formatting:</b>
+<button type="button" onclick="mdInsert('## ','')">Heading</button>
+<button type="button" onclick="mdInsert('**','**')">Bold</button>
+<button type="button" onclick="mdInsert('*','*')">Italic</button>
+<button type="button" onclick="mdInsert('- ','')">List item</button>
+</div>
+<label>Article body (markdown-lite: ## heading, **bold**, *italic*, - list)</label>
+<textarea id="artBody" style="min-height:220px" placeholder="## Start with a hook&#10;Write your article here..."></textarea>
+<label><input type="checkbox" id="artPublished" style="width:auto"> Published (untick = draft, hidden from visitors)</label><br>
+<button onclick="saveArticle()">💾 Save Article</button>
+<button class="ghost" onclick="clearEditor()">New / Clear</button>
+<button class="ghost" onclick="previewArticle()">👁 Preview</button>
+<p id="saveMsg" class="celebrate"></p><div id="artPreview"></div>
+<h3>📨 Pending Viewer Submissions</h3><div id="adminSubmissions"></div>
+<h3>💬 Comment Moderation</h3><div id="adminComments"></div>
+<h3>🗂 Your Articles</h3><div id="adminList"></div>
+<h3>⬇ Export / Import (for permanent GitHub pages)</h3>
+<button onclick="exportArticles()">Export Articles JSON</button>
+<label style="display:block;margin-top:10px">Import Articles JSON</label>
+<input type="file" id="importFile" accept=".json,application/json" onchange="importArticles(event)">
+<p>Workflow: write here → Publish → Export JSON (or Download article HTML from your article list) → send the file to Muse / commit it to the <b>grammargiggle</b> GitHub repo → it becomes a permanent page Google can index.</p>
+</div></div></section>
+
+</main>
+<footer>GrammarGiggle — learn grammar, laugh first. Practice material only; not affiliated with IELTS.</footer>
+<script>
+// ---------- Puns ----------
+const PUNS=[
+["🐱 Cat","I’m not kitten you — this is purr-fect!","Homophones: purr-fect sounds like perfect."],
+["🐶 Dog","That exam was ruff, but I’m paws-itive I passed.","ruff/rough and paws/pause sound-alikes."],
+["🍐 Food","We make a great pear — lettuce celebrate!","pear/pair and lettuce/let us are homophones."],
+["🌊 Ocean","I’m shore you’ll love this current joke.","shore/sure homophone; current = water flow + electricity."],
+["📚 Book","That was a novel idea — a real page-turner.","novel = new idea and also a book: double meaning."],
+["🌿 Plant","I’m rooting for you — just give it thyme.","root = plant part + support; thyme/time homophone."],
+["🌧️ Weather","Rain or reign, the king stays dry.","rain/reign/rein: three homophones, three meanings."],
+["🏫 School","They’re putting their books over there.","they’re=they are, their=belonging, there=place."],
+["🎂 Birthday","It’s your day — the cake lost its candles!","it’s=it is; its=belonging, no apostrophe."],
+["🌍 Earth","The tree decided to leaf early.","leaf/leave near-homophone; branch out = try new things."]];
+const pg=document.getElementById('punGrid');
+PUNS.forEach(p=>{const d=document.createElement('div');d.className='card';
+d.innerHTML=`<h3>${p[0]} Puns</h3><p>${p[1]}</p><div class="why"><b>Why it works:</b> ${p[2]}</div><button>Copy pun</button>`;
+d.querySelector('button').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(p[1]);pg.appendChild(d);});
+function shufflePun(){document.getElementById('punDay').textContent=PUNS[Math.floor(Math.random()*PUNS.length)][1];}
+// ---------- Vocab ----------
+const VOCAB=[["Novel","new; also a long story book"],["Current","water/electric flow; also happening now"],["Bank","river side; also money place"],["Reign","rule of a king/queen"],["Thyme","a herb, sounds like time"],["Shore","land beside sea, sounds like sure"]];
+const vg=document.getElementById('vocabGrid');
+VOCAB.forEach(v=>{const d=document.createElement('div');d.className='card flip';d.innerHTML=v[0]+'<small>tap to flip</small>';
+let f=false;d.onclick=()=>{f=!f;d.innerHTML=f?('<small>'+v[1]+'</small>'):(v[0]+'<small>tap to flip</small>');};vg.appendChild(d);});
+// ---------- Grammar Test ----------
+const GT=[
+["She ___ to school every day.",["go","goes","going","gone"],1,"Present simple, third person singular adds -s: goes."],
+["They ___ football now.",["plays","is playing","are playing","play yesterday"],2,"Happening now + they → are playing."],
+["I ___ him yesterday.",["see","saw","seen","sees"],1,"Yesterday = finished past → saw."],
+["Choose correct:",["Their going there.","They're going there.","There going their.","Theyre going there."],1,"They're = they are."],
+["It’s raining, so the dog lost ___ ball.",["it's","its","it","its'"],1,"Its = belonging, no apostrophe."],
+["He has ___ his homework.",["do","did","done","does"],2,"has + past participle: done."],
+["If it rains, we ___ at home.",["will stay","stayed yesterday","stays","staying"],0,"First conditional: if + present, will + verb."],
+["The book ___ by a famous author.",["wrote","was written","write","writing"],1,"Passive: was + past participle."],
+["She is taller ___ her brother.",["then","than","that","to"],1,"Comparatives use than."],
+["I have lived here ___ 2020.",["for","since","from yesterday","at"],1,"Since + starting point in time."]];
+let gtI=0,gtScore=0;
+function startGrammarTest(){gtI=0;gtScore=0;showGT();}
+function showGT(){const b=document.getElementById('gtBox');
+if(gtI>=GT.length){b.innerHTML=`<h3>Your score: ${gtScore}/${GT.length}</h3><p>${gtScore>=8?'Excellent! 🎉':gtScore>=5?'Good — keep practising!':'Keep going — try the Tenses Game!'}</p><button onclick="startGrammarTest()">Retake Test</button>`;return;}
+const q=GT[gtI];b.innerHTML=`<p><b>Question ${gtI+1}/${GT.length}</b> · Score ${gtScore}</p><p>${q[0]}</p>`;
+q[1].forEach((o,i)=>{const btn=document.createElement('button');btn.className='opt';btn.textContent=o;
+btn.onclick=()=>{const ok=i===q[2];if(ok)gtScore++;btn.className='opt '+(ok?'correct':'wrong');
+b.innerHTML+=`<div class="why">${ok?'✅ Correct!':'❌ Not quite.'} ${q[3]}</div><button onclick="gtI++;showGT()">Next</button>`;};b.appendChild(btn);});}
+// ---------- IELTS ----------
+function ieltsQ(id,opts,ans,why){const box=document.getElementById(id);
+opts.forEach((o,i)=>{const btn=document.createElement('button');btn.className='opt';btn.textContent=o;
+btn.onclick=()=>{btn.className='opt '+(i===ans?'correct':'wrong');
+document.getElementById('ieltsScore').innerHTML=`<div class="why">${i===ans?'✅ Correct.':'❌ Try again.'} ${why} <br><b>Band guide:</b> most answers right with evidence = around Band 7 practice level; half right = around Band 6. Estimate only, not official.</div>`;};
+box.appendChild(btn);});}
+ieltsQ('ieltsQ1',["making libraries bigger","saving money and reducing waste","selling more drills"],1,"The passage says it saves families money and reduces waste.");
+ieltsQ('ieltsQ2',["True","False","Not Given"],2,"Charges are never mentioned, so Not Given.");
+let ieltsInt=null;
+function startIeltsTimer(){let s=40*60;clearInterval(ieltsInt);
+ieltsInt=setInterval(()=>{s--;const m=String(Math.floor(s/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');
+document.getElementById('ieltsTimer').textContent=m+':'+ss;if(s<=0){clearInterval(ieltsInt);alert('Time up! Check your word count and plan.');}},1000);}
+function countWords(){const t=document.getElementById('ieltsEssay').value.trim();
+document.getElementById('ieltsWords').textContent=t?t.split(/\s+/).length:0;}
+const SPEAK=["Describe a skill you want to learn.","Describe a place you visited and liked.","Should children learn languages early? Why?","Describe a book or film that influenced you.","How has technology changed study habits?"];
+function nextSpeaking(){document.getElementById('speakingTopic').textContent=SPEAK[Math.floor(Math.random()*SPEAK.length)];}
+// ---------- Tenses Game ----------
+const LEVELS=[[0,"Level 1 · Beginner"],[50,"Level 2 · Explorer"],[120,"Level 3 · Challenger"],[220,"Level 4 · Grammar Hero"],[360,"Level 5 · Tense Master"]];
+function levelFor(p){let l=0;LEVELS.forEach((x,i)=>{if(p>=x[0])l=i;});return l;}
+const GAME=[ // [minLevel, question, options, answer, why]
+[0,"She ___ daily.",["play","plays","playing"],1,"Third person present simple: plays."],
+[0,"I ___ TV now.",["am watching","watch yesterday","watches"],0,"Now → am watching."],
+[0,"They ___ to school yesterday.",["go","went","goes"],1,"Yesterday → went."],
+[1,"He ___ his keys. He can't find them.",["has lost","lose","loses yesterday"],0,"Result now → has lost."],
+[1,"While I was cooking, she ___.",["arrives","arrived","arrive"],1,"Past continuous + past simple interruption."],
+[1,"Tomorrow we ___ a picnic.",["will have","had","has yesterday"],0,"Future: will have."],
+[2,"If I ___ rich, I would travel.",["am","were","was being"],1,"Second conditional: if I were."],
+[2,"The bridge ___ in 1990.",["built","was built","builds"],1,"Passive past: was built."],
+[2,"She said she ___ tired.",["is","was","be"],1,"Reported speech backshift: was."],
+[3,"By 2030, they ___ the project.",["will have finished","finish yesterday","finishes"],0,"Future perfect: will have finished."],
+[3,"Hardly ___ when it rained.",["had we left","we leave","we leaves"],0,"Inversion after hardly: had we left."],
+[4,"I wish I ___ harder last year.",["had studied","study","studies"],0,"Wish about past: had studied."]];
+let g={points:+(localStorage.getItem('gg_points')||0),streak:0,lives:3,playing:false};
+function saveGame(){localStorage.setItem('gg_points',g.points);}
+function renderGame(){const l=levelFor(g.points);
+document.getElementById('gameLevel').textContent=LEVELS[l][1];
+document.getElementById('gamePoints').textContent=g.points;
+document.getElementById('gameStreak').textContent=g.streak;
+document.getElementById('gameLives').textContent=g.lives;
+const next=LEVELS[l+1];
+if(next){const prev=LEVELS[l][0];document.getElementById('gameBar').style.width=Math.min(100,(g.points-prev)/(next[0]-prev)*100)+'%';
+document.getElementById('gameNext').textContent=`${next[0]-g.points} points to ${next[1]}`;}
+else{document.getElementById('gameBar').style.width='100%';document.getElementById('gameNext').textContent='Top level reached! 🏆';}}
+function startGame(){g.lives=3;g.streak=0;g.playing=true;document.getElementById('gameMsg').textContent='';nextGameQ();}
+function resetGame(){g.points=0;saveGame();renderGame();document.getElementById('gameBox').innerHTML='<button onclick="startGame()">▶ Start Game</button> <button onclick="resetGame()">Reset Saved Score</button>';}
+function nextGameQ(){renderGame();const b=document.getElementById('gameBox');
+if(g.lives<=0){b.innerHTML=`<h3>Game over!</h3><p>Points saved: ${g.points} · ${LEVELS[levelFor(g.points)][1]}</p><button onclick="startGame()">Play Again</button>`;return;}
+const pool=GAME.filter(q=>q[0]<=levelFor(g.points));
+const q=pool[Math.floor(Math.random()*pool.length)];
+b.innerHTML=`<p><b>${q[1]}</b></p>`;
+q[2].forEach((o,i)=>{const btn=document.createElement('button');btn.className='opt';btn.textContent=o;
+btn.onclick=()=>{const before=levelFor(g.points);
+if(i===q[3]){g.streak++;const gain=10+(g.streak>=3?5:0);g.points+=gain;saveGame();
+btn.className='opt correct';
+const after=levelFor(g.points);
+document.getElementById('gameMsg').textContent=after>before?`🎉 LEVEL UP! ${LEVELS[after][1]} — harder questions unlocked!`:`✅ +${gain} points!`;
+b.innerHTML+=`<div class="why">${q[4]}</div><button onclick="nextGameQ()">Next Question</button>`;}
+else{g.streak=0;g.lives--;btn.className='opt wrong';document.getElementById('gameMsg').textContent='❌ Life lost!';
+b.innerHTML+=`<div class="why">${q[4]}</div><button onclick="nextGameQ()">Next Question</button>`;}
+renderGame();};b.appendChild(btn);});}
+renderGame();
+
+// ---------- Articles + Admin ----------
+// ARTICLES-CORE-START
+const ADMIN_HASH="8bd79861"; // hash of default passcode; change it (see README)
+function ggHash(str){let h=5381;for(let i=0;i<str.length;i++){h=(((h<<5)+h)+str.charCodeAt(i))>>>0;}return h.toString(16);}
+function slugify(t){return (t||"article").toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||"article";}
+function escHtml(t){return String(t||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function mdLite(t){const lines=escHtml(t).split(/\n/);let out="",inList=false;
+for(const raw of lines){const line=raw.trim();
+const fmt=x=>x.replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<i>$1</i>");
+if(line.startsWith("- ")){if(!inList){out+="<ul>";inList=true;}out+="<li>"+fmt(line.slice(2))+"</li>";continue;}
+if(inList){out+="</ul>";inList=false;}
+if(!line)continue;
+if(line.startsWith("## "))out+="<h3>"+fmt(line.slice(3))+"</h3>";
+else if(line.startsWith("# "))out+="<h3>"+fmt(line.slice(2))+"</h3>";
+else out+="<p>"+fmt(line)+"</p>";}
+if(inList)out+="</ul>";return out;}
+function articleStandaloneHtml(a){const url="https://Raja9812.github.io/Grammargiggle/articles/"+slugify(a.title)+".html";
+return "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"UTF-8\">"
++"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
++"<title>"+escHtml(a.title)+" | GrammarGiggle</title>"
++"<meta name=\"description\" content=\""+escHtml(a.excerpt||a.title)+"\">"
++"<link rel=\"canonical\" href=\""+url+"\">"
++"<style>body{font-family:system-ui,sans-serif;max-width:800px;margin:auto;padding:24px;line-height:1.6;background:#fff8ec;color:#222}</style></head><body>"
++"<p><a href=\"../\">😄 GrammarGiggle</a> · "+escHtml(a.category)+"</p><h1>"+escHtml(a.title)+"</h1>"
++"<p><i>"+escHtml(a.excerpt||"")+"</i></p><p>By "+escHtml(a.author||"GrammarGiggle")+"</p>"+mdLite(a.body||"")
++"<p>Tags: "+escHtml((a.tags||[]).join(", "))+"</p></body></html>";}
+// ARTICLES-CORE-END
+const SEED_ARTICLES=[
+{id:"seed1",title:"Their, There and They're — Never Mix Them Again",category:"Grammar",excerpt:"Three words, one sound. Learn the trick that makes them easy forever.",tags:["homophones","common mistakes"],published:true,created:"2026-12-21",body:"## The 10-second trick\n**Their** shows belonging: their books. **There** shows place: over there. **They're** is short for they are.\n## Try it\n- They're putting their bags over there.\n- Their teacher said they're ready.\nRead it aloud and ask: belonging, place, or they are?"},
+{id:"seed2",title:"10 Cat Puns That Teach You Homophones",category:"Puns",excerpt:"Purr-fect grammar: learn sound-alike words while you laugh.",tags:["puns","homophones","vocabulary"],published:true,created:"2026-12-21",body:"## Why cat puns work\nA pun swaps a word for a sound-alike. *Purr-fect* sounds like **perfect**, and *kitten* plays on **kidding**.\n- I'm not kitten you — this is purr-fect!\n- That exam was ruff, but I'm paws-itive I passed.\n## Your turn\nWrite one pun, then name the two sound-alike words. That naming step is where the grammar learning happens."},
+{id:"seed3",title:"IELTS Writing Task 2: The 4-Paragraph Plan",category:"IELTS",excerpt:"A simple structure that helps you answer the question, organise ideas and finish on time.",tags:["IELTS","writing","exam tips"],published:true,created:"2026-12-21",body:"## Plan before you write\nSpend 5 minutes planning. Examiners reward a clear position and organised ideas.\n- **Paragraph 1:** paraphrase the question + your opinion\n- **Paragraph 2:** first main idea + example\n- **Paragraph 3:** second main idea + example\n- **Paragraph 4:** conclusion, restate your opinion\n## Practice\nUse the IELTS timer on this site, write 250+ words, then self-check with the band guidance."}];
+function loadArticles(){try{const raw=localStorage.getItem('gg_articles_v1');
+if(raw===null){localStorage.setItem('gg_articles_v1',JSON.stringify(SEED_ARTICLES));return SEED_ARTICLES.slice();}
+const arr=JSON.parse(raw);return Array.isArray(arr)?arr:[];}catch(e){return SEED_ARTICLES.slice();}}
+function storeArticles(a){localStorage.setItem('gg_articles_v1',JSON.stringify(a));}
+function renderArticles(){const f=document.getElementById('articleFilter').value;
+const grid=document.getElementById('articleGrid');grid.innerHTML="";
+const list=loadArticles().filter(a=>a.published&&(!f||a.category===f));
+if(!list.length){grid.innerHTML="<p>No published articles in this category yet.</p>";return;}
+list.forEach(a=>{const d=document.createElement('div');d.className='card';
+d.innerHTML=`<span class="badge">${escHtml(a.category)}</span><h3>${escHtml(a.title)}</h3><p><small>By ${escHtml(a.author||"GrammarGiggle")} · 💬 ${commentsFor(a.id).length} comment(s)</small></p><p>${escHtml(a.excerpt||"")}</p>`
++(a.tags||[]).map(t=>`<span class="tag">${escHtml(t)}</span>`).join("")
++`<br><button>Read article</button>`;
+d.querySelector('button').onclick=()=>readArticle(a.id);grid.appendChild(d);});}
+let currentArticleId=null;
+function readArticle(id){const a=loadArticles().find(x=>x.id===id&&x.published);if(!a)return;
+currentArticleId=id;
+const r=document.getElementById('articleReader');
+r.innerHTML=`<div class="card article-body"><span class="badge">${escHtml(a.category)}</span><h3>${escHtml(a.title)}</h3><p><small>By ${escHtml(a.author||"GrammarGiggle")}${a.created?" · "+escHtml(a.created):""}</small></p><p><i>${escHtml(a.excerpt||"")}</i></p>${mdLite(a.body||"")}<p>${(a.tags||[]).map(t=>`<span class="tag">${escHtml(t)}</span>`).join("")}</p>`
++`<h3>💬 Comments</h3><div id="commentList"></div>`
++`<label>Your name</label><input id="commentName" placeholder="Your name">`
++`<label>Your comment</label><textarea id="commentText" style="min-height:80px" placeholder="Be kind and helpful..."></textarea>`
++`<button onclick="postComment()">💬 Post Comment</button><p id="commentMsg"></p>`
++`<p class="note">Comments are saved in this browser on this static site. Shared comments for every visitor need a comments service/backend (next upgrade: e.g. Giscus/GitHub Discussions or Firebase).</p>`
++`<button class="ghost" onclick="document.getElementById('articleReader').innerHTML='';currentArticleId=null">Close</button></div>`;
+renderComments(id);
+r.scrollIntoView({behavior:"smooth"});}
+function renderComments(articleId){const box=document.getElementById('commentList');if(!box)return;
+const list=commentsFor(articleId);const mine=myCommentIds();
+if(!list.length){box.innerHTML="<p>No comments yet — be the first to share your thoughts! 😊</p>";return;}
+box.innerHTML="";list.forEach(c=>{const d=document.createElement('div');d.className='comment';
+d.innerHTML=`<b>${escHtml(c.name)}</b> <small>${escHtml((c.created||"").slice(0,10))}</small><p>${escHtml(c.text)}</p>`;
+if(mine.includes(c.id)||isAdmin()){const b=document.createElement('button');b.className='danger';
+b.textContent=isAdmin()&&!mine.includes(c.id)?"🗑 Delete (admin)":"🗑 Delete my comment";
+b.onclick=()=>deleteComment(c.id);d.appendChild(b);}box.appendChild(d);});}
+function postComment(){if(!currentArticleId)return;
+const name=document.getElementById('commentName').value.trim();
+const text=document.getElementById('commentText').value.trim();
+const msg=document.getElementById('commentMsg');
+if(!name||!text){msg.textContent="⚠️ Please write your name and a comment.";return;}
+const c=ggStore.addComment(currentArticleId,name,text);
+const mine=myCommentIds();mine.push(c.id);localStorage.setItem('gg_my_comments',JSON.stringify(mine));
+document.getElementById('commentText').value="";msg.textContent="✅ Comment posted!";
+renderComments(currentArticleId);renderArticles();}
+function deleteComment(id){if(!confirm("Delete this comment?"))return;
+ggStore.deleteComment(id);
+localStorage.setItem('gg_my_comments',JSON.stringify(myCommentIds().filter(x=>x!==id)));
+if(currentArticleId)renderComments(currentArticleId);
+renderArticles();if(isAdmin())renderAdminQueues();}
+function isAdmin(){return sessionStorage.getItem('gg_admin')==="1";}
+function adminLogin(){const v=document.getElementById('adminPass').value;
+if(ggHash(v)===ADMIN_HASH){sessionStorage.setItem('gg_admin',"1");showAdmin();}
+else document.getElementById('adminMsg').textContent="❌ Wrong passcode. Try again.";}
+function adminLogout(){sessionStorage.removeItem('gg_admin');showAdmin();}
+function showAdmin(){const on=isAdmin();
+document.getElementById('adminLogin').classList.toggle('hidden',on);
+document.getElementById('adminPanel').classList.toggle('hidden',!on);
+if(on){renderAdminList();renderAdminQueues();}}
+function mdInsert(before,after){const t=document.getElementById('artBody');
+const a=t.selectionStart,b=t.selectionEnd,sel=t.value.slice(a,b)||"text";
+t.value=t.value.slice(0,a)+before+sel+after+t.value.slice(b);t.focus();}
+function editorArticle(){return{id:document.getElementById('artId').value||("art"+Date.now()),
+author:document.getElementById('artAuthor').value.trim()||"GrammarGiggle",
+title:document.getElementById('artTitle').value.trim(),
+category:document.getElementById('artCategory').value,
+excerpt:document.getElementById('artExcerpt').value.trim(),
+tags:document.getElementById('artTags').value.split(",").map(x=>x.trim()).filter(Boolean),
+body:document.getElementById('artBody').value.trim(),
+published:document.getElementById('artPublished').checked,
+created:new Date().toISOString().slice(0,10)};}
+function saveArticle(){if(!isAdmin())return;const a=editorArticle();
+if(!a.title||!a.body){document.getElementById('saveMsg').textContent="⚠️ Title and body are required.";return;}
+const all=loadArticles();const i=all.findIndex(x=>x.id===a.id);
+if(i>=0){a.created=all[i].created||a.created;all[i]=a;}else all.unshift(a);
+storeArticles(all);document.getElementById('artId').value=a.id;
+document.getElementById('saveMsg').textContent=a.published?"✅ Published! It now shows in Articles above.":"✅ Draft saved (hidden from visitors).";
+renderArticles();renderAdminList();}
+function clearEditor(){["artId","artAuthor","artTitle","artExcerpt","artTags","artBody"].forEach(id=>document.getElementById(id).value="");
+document.getElementById('artPublished').checked=false;document.getElementById('artPreview').innerHTML="";
+document.getElementById('saveMsg').textContent="";}
+function previewArticle(){const a=editorArticle();
+document.getElementById('artPreview').innerHTML=`<div class="card article-body"><h3>${escHtml(a.title||"Untitled")}</h3><p><i>${escHtml(a.excerpt)}</i></p>${mdLite(a.body)}</div>`;}
+function editArticle(id){const a=loadArticles().find(x=>x.id===id);if(!a)return;
+document.getElementById('artId').value=a.id;document.getElementById('artAuthor').value=a.author||"";
+document.getElementById('artTitle').value=a.title||"";
+document.getElementById('artCategory').value=a.category||"Grammar";
+document.getElementById('artExcerpt').value=a.excerpt||"";
+document.getElementById('artTags').value=(a.tags||[]).join(", ");
+document.getElementById('artBody').value=a.body||"";
+document.getElementById('artPublished').checked=!!a.published;
+document.getElementById('admin').scrollIntoView({behavior:"smooth"});}
+function deleteArticle(id){if(!isAdmin())return;if(!confirm("Delete this article?"))return;
+storeArticles(loadArticles().filter(x=>x.id!==id));renderArticles();renderAdminList();}
+function togglePublish(id){if(!isAdmin())return;const all=loadArticles();
+const a=all.find(x=>x.id===id);if(a)a.published=!a.published;storeArticles(all);
+renderArticles();renderAdminList();}
+function downloadFile(name,content,type){const blob=new Blob([content],{type:type||"text/plain"});
+const u=URL.createObjectURL(blob);const l=document.createElement('a');l.href=u;l.download=name;l.click();
+setTimeout(()=>URL.revokeObjectURL(u),500);}
+function downloadArticleHtml(id){const a=loadArticles().find(x=>x.id===id);if(!a)return;
+downloadFile(slugify(a.title)+".html",articleStandaloneHtml(a),"text/html");}
+function exportArticles(){downloadFile("grammargiggle-articles.json",JSON.stringify(loadArticles(),null,2),"application/json");}
+function importArticles(ev){const file=ev.target.files[0];if(!file)return;
+const reader=new FileReader();reader.onload=()=>{try{const arr=JSON.parse(reader.result);
+if(!Array.isArray(arr))throw new Error("not a list");
+const clean=arr.filter(a=>a&&a.title).map(a=>({id:a.id||("art"+Date.now()+Math.random()),
+title:String(a.title),category:["Grammar","Puns","Vocabulary","IELTS","Tenses"].includes(a.category)?a.category:"Grammar",
+excerpt:String(a.excerpt||""),tags:Array.isArray(a.tags)?a.tags.map(String):[],
+body:String(a.body||""),author:String(a.author||"GrammarGiggle"),published:!!a.published,created:a.created||new Date().toISOString().slice(0,10)}));
+storeArticles(clean);renderArticles();renderAdminList();
+document.getElementById('saveMsg').textContent="✅ Imported "+clean.length+" articles.";
+}catch(e){document.getElementById('saveMsg').textContent="❌ Import failed: invalid JSON file.";}};
+reader.readAsText(file);}
+function renderAdminList(){const box=document.getElementById('adminList');box.innerHTML="";
+const all=loadArticles();
+if(!all.length){box.innerHTML="<p>No articles yet. Write your first one above.</p>";return;}
+all.forEach(a=>{const d=document.createElement('div');d.className='card';
+d.innerHTML=`<b>${escHtml(a.title)}</b> · ${escHtml(a.category)} · ${a.published?"✅ Published":"📝 Draft"}<br>`;
+[["✏️ Edit",()=>editArticle(a.id)],[a.published?"Unpublish":"Publish",()=>togglePublish(a.id)],
+["⬇ Download article HTML",()=>downloadArticleHtml(a.id)],["🗑 Delete",()=>deleteArticle(a.id)]]
+.forEach(([label,fn])=>{const b=document.createElement('button');b.textContent=label;
+if(label.includes("Delete"))b.className="danger";b.onclick=fn;d.appendChild(b);});
+box.appendChild(d);});}
+
+// ---------- Viewer comments + article submissions ----------
+// Storage adapter: today localStorage (static site). A backend/comments
+// service (Giscus, Firebase, own API) can replace ggStore later without
+// changing the UI functions below.
+// COMMUNITY-CORE-START
+function ggUid(prefix){return prefix+Date.now()+Math.floor(Math.random()*100000);}
+function makeComment(articleId,name,text){return{id:ggUid("c"),articleId:String(articleId),
+name:String(name||"").trim().slice(0,60),text:String(text||"").trim().slice(0,1000),
+created:new Date().toISOString()};}
+function makeSubmission(o){return{id:ggUid("sub"),status:"pending",
+author:String(o.author||"").trim().slice(0,60),title:String(o.title||"").trim().slice(0,160),
+category:["Grammar","Puns","Vocabulary","IELTS","Tenses"].includes(o.category)?o.category:"Grammar",
+excerpt:String(o.excerpt||"").trim().slice(0,300),
+tags:Array.isArray(o.tags)?o.tags.map(String):String(o.tags||"").split(",").map(x=>x.trim()).filter(Boolean),
+body:String(o.body||"").trim(),created:new Date().toISOString()};}
+function approveSubmissionData(submissions,articles,id){
+const sub=submissions.find(x=>x.id===id&&x.status==="pending");if(!sub)return null;
+sub.status="approved";
+const article={id:ggUid("art"),author:sub.author||"GrammarGiggle reader",title:sub.title,
+category:sub.category,excerpt:sub.excerpt,tags:sub.tags,body:sub.body,
+published:true,created:new Date().toISOString().slice(0,10)};
+articles.unshift(article);return article;}
+function rejectSubmissionData(submissions,id){
+const i=submissions.findIndex(x=>x.id===id);if(i<0)return false;
+submissions.splice(i,1);return true;}
+// COMMUNITY-CORE-END
+const ggStore={
+load(key){try{const a=JSON.parse(localStorage.getItem(key)||"[]");return Array.isArray(a)?a:[];}catch(e){return[];}},
+save(key,a){localStorage.setItem(key,JSON.stringify(a));},
+comments(){return this.load('gg_comments_v1');},
+addComment(articleId,name,text){const all=this.comments();const c=makeComment(articleId,name,text);
+all.push(c);this.save('gg_comments_v1',all);return c;},
+deleteComment(id){this.save('gg_comments_v1',this.comments().filter(c=>c.id!==id));},
+submissions(){return this.load('gg_submissions_v1');},
+addSubmission(o){const all=this.submissions();const s=makeSubmission(o);
+all.unshift(s);this.save('gg_submissions_v1',all);return s;},
+saveSubmissions(a){this.save('gg_submissions_v1',a);}};
+function commentsFor(articleId){return ggStore.comments().filter(c=>c.articleId===articleId);}
+function myCommentIds(){try{const a=JSON.parse(localStorage.getItem('gg_my_comments')||"[]");
+return Array.isArray(a)?a:[];}catch(e){return[];}}
+function subMdInsert(before,after){const t=document.getElementById('subBody');
+const a=t.selectionStart,b=t.selectionEnd,sel=t.value.slice(a,b)||"text";
+t.value=t.value.slice(0,a)+before+sel+after+t.value.slice(b);t.focus();}
+let lastSubmissionId=null;
+function viewerSubmissionFromForm(){return{author:document.getElementById('subName').value,
+title:document.getElementById('subTitle').value,category:document.getElementById('subCategory').value,
+excerpt:document.getElementById('subExcerpt').value,tags:document.getElementById('subTags').value,
+body:document.getElementById('subBody').value};}
+function submitViewerArticle(){const o=viewerSubmissionFromForm();const msg=document.getElementById('subMsg');
+if(!o.author.trim()||!o.title.trim()||!o.body.trim()){
+msg.textContent="⚠️ Your name, title and article body are required.";return;}
+const s=ggStore.addSubmission(o);lastSubmissionId=s.id;
+msg.textContent="✅ Submitted for review! The admin will approve it before it appears in Articles. Download the JSON below and send it to the admin to make it permanent.";
+document.getElementById('subPreview').innerHTML=`<div class="card article-body"><span class="badge">⏳ Pending review</span><h3>${escHtml(s.title)}</h3><p><small>By ${escHtml(s.author)}</small></p><p><i>${escHtml(s.excerpt)}</i></p>${mdLite(s.body)}</div>`;
+if(isAdmin())renderAdminQueues();}
+function exportMySubmission(){const all=ggStore.submissions();
+const s=all.find(x=>x.id===lastSubmissionId)||makeSubmission(viewerSubmissionFromForm());
+if(!s.title||!s.body){document.getElementById('subMsg').textContent="⚠️ Write your title and article first, then download.";return;}
+downloadFile(slugify(s.title)+"-submission.json",JSON.stringify(s,null,2),"application/json");}
+function renderAdminQueues(){renderAdminSubmissions();renderAdminComments();}
+function renderAdminSubmissions(){const box=document.getElementById('adminSubmissions');if(!box)return;
+const pending=ggStore.submissions().filter(s=>s.status==="pending");
+if(!pending.length){box.innerHTML="<p>No pending viewer submissions.</p>";return;}
+box.innerHTML="";pending.forEach(s=>{const d=document.createElement('div');d.className='card article-body';
+d.innerHTML=`<span class="badge">⏳ Pending</span> <b>${escHtml(s.title)}</b> · ${escHtml(s.category)}<br><small>By ${escHtml(s.author)} · ${escHtml((s.created||"").slice(0,10))}</small><p><i>${escHtml(s.excerpt)}</i></p>${mdLite(s.body)}<p>${(s.tags||[]).map(t=>`<span class="tag">${escHtml(t)}</span>`).join("")}</p>`;
+[["✅ Approve & Publish",()=>approveSubmission(s.id)],
+["✏️ Edit before publishing",()=>editSubmission(s.id)],
+["🗑 Reject",()=>rejectSubmission(s.id)]].forEach(([label,fn])=>{
+const b=document.createElement('button');b.textContent=label;
+if(label.includes("Reject"))b.className="danger";b.onclick=fn;d.appendChild(b);});
+box.appendChild(d);});}
+function approveSubmission(id){if(!isAdmin())return;
+const subs=ggStore.submissions(),arts=loadArticles();
+const article=approveSubmissionData(subs,arts,id);if(!article)return;
+ggStore.saveSubmissions(subs);storeArticles(arts);
+renderArticles();renderAdminList();renderAdminQueues();
+document.getElementById('saveMsg').textContent="✅ Approved and published: "+article.title+" (by "+article.author+")";}
+function rejectSubmission(id){if(!isAdmin())return;if(!confirm("Reject and delete this submission?"))return;
+const subs=ggStore.submissions();rejectSubmissionData(subs,id);ggStore.saveSubmissions(subs);
+renderAdminQueues();}
+function editSubmission(id){if(!isAdmin())return;
+const s=ggStore.submissions().find(x=>x.id===id);if(!s)return;
+document.getElementById('artId').value="";document.getElementById('artAuthor').value=s.author||"";
+document.getElementById('artTitle').value=s.title||"";document.getElementById('artCategory').value=s.category||"Grammar";
+document.getElementById('artExcerpt').value=s.excerpt||"";
+document.getElementById('artTags').value=(s.tags||[]).join(", ");
+document.getElementById('artBody').value=s.body||"";document.getElementById('artPublished').checked=true;
+document.getElementById('saveMsg').textContent="✏️ Loaded into editor — Save Article to publish, then Reject the pending copy to clear the queue.";
+document.getElementById('admin').scrollIntoView({behavior:"smooth"});}
+function renderAdminComments(){const box=document.getElementById('adminComments');if(!box)return;
+const all=ggStore.comments();const arts=loadArticles();
+if(!all.length){box.innerHTML="<p>No comments yet.</p>";return;}
+box.innerHTML="";all.slice().reverse().forEach(c=>{const a=arts.find(x=>x.id===c.articleId);
+const d=document.createElement('div');d.className='comment';
+d.innerHTML=`<b>${escHtml(c.name)}</b> <small>${escHtml((c.created||"").slice(0,10))} · on “${escHtml(a?a.title:c.articleId)}”</small><p>${escHtml(c.text)}</p>`;
+const b=document.createElement('button');b.className='danger';b.textContent="🗑 Delete comment";
+b.onclick=()=>deleteComment(c.id);d.appendChild(b);box.appendChild(d);});}
+renderArticles();showAdmin();
+
+</script>
+</body>
+</html>
