@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GrammarGiggle — Funny Puns That Teach You Grammar | Grammar Test, IELTS Practice & Tenses Game</title>
-<meta name="description" content="Learn English grammar through funny puns. Every pun comes with a simple why-it-works explanation, plus grammar lessons, vocabulary cards, a grammar test, IELTS practice and a tenses game, grammar articles, reader comments and article submissions.">
+<meta name="description" content="Learn English grammar through funny puns. Every pun comes with a simple why-it-works explanation, plus grammar lessons, vocabulary cards, a grammar test, complete IELTS guide with practice tests, notes and worksheets, and a tenses game, grammar articles, reader comments and article submissions.">
 <meta name="keywords" content="grammar puns, funny puns, english grammar, grammar test, IELTS practice, tenses game, vocabulary, homophones">
 <link rel="canonical" href="https://Raja9812.github.io/Grammargiggle/">
 <meta property="og:title" content="GrammarGiggle — Funny Puns That Teach You Grammar">
-<meta property="og:description" content="Puns with why-it-works grammar explanations, lessons, vocab cards, grammar test, IELTS practice and a tenses game and grammar articles.">
+<meta property="og:description" content="Puns with why-it-works grammar explanations, lessons, vocab cards, grammar test, complete IELTS guide with practice tests, notes and worksheets, and a tenses game and grammar articles.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://Raja9812.github.io/Grammargiggle/">
 <style>
@@ -36,6 +36,11 @@ label{font-weight:700}.adminbox{border:2px dashed #ff8a5c;border-radius:14px;pad
 .article-body h3{margin-bottom:4px}.hidden{display:none}button.ghost{background:#eee;color:#222}button.danger{background:#c33}
 .comment{border-top:1px solid #ffe1b3;padding:10px 0}.comment small{color:#777}.note{background:#fff3d6;border-left:4px solid #ffb84d;padding:10px 12px;border-radius:8px}
 footer{text-align:center;padding:24px;color:#666}.celebrate{font-size:1.4rem;font-weight:800;color:#e0651f}
+.ielts-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.ielts-tabs button{background:#222}.ielts-tabs button.active{background:#ff8a5c}
+.tablewrap{overflow-x:auto}.ielts-table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95rem}
+.ielts-table th,.ielts-table td{border:1px solid #ffe1b3;padding:9px;text-align:left;vertical-align:top}
+.ielts-table th{background:#fff3d6}details{margin:10px 0}summary{cursor:pointer;font-weight:700;color:#e0651f}
+@media print{nav,header,footer,button{display:none}}
 </style>
 </head>
 <body>
@@ -66,21 +71,196 @@ footer{text-align:center;padding:24px;color:#666}.celebrate{font-size:1.4rem;fon
 <p>10 multiple-choice questions. Choose an answer, read the explanation, and get your score at the end.</p>
 <div id="gtBox"><button onclick="startGrammarTest()">Start Grammar Test</button></div></section>
 
-<section id="ielts"><h2>🌍 IELTS Practice Test</h2>
-<p><b>Practice only — not official IELTS.</b> IELTS-style Reading/Listening questions in text form, a Writing task with timer, and Speaking topics. Band guidance below is an estimate to help you practise, not an official score.</p>
-<h3>Reading (text)</h3><div class="card"><p><b>Passage:</b> “City libraries now lend more than books. Members can borrow tools, seeds and musical instruments. Librarians say this saves families money and reduces waste, because one drill shared by fifty homes replaces fifty drills bought and rarely used.”</p>
-<p><b>Q1.</b> According to the passage, sharing tools mainly helps by…</p><div id="ieltsQ1"></div>
-<p><b>Q2.</b> True / False / Not Given: “Libraries charge members for borrowing seeds.”</p><div id="ieltsQ2"></div>
-<p id="ieltsScore"></p></div>
-<h3>Writing Task 2 — with timer</h3><div class="card">
+<section id="ielts"><h2>🌍 IELTS Complete Guide, Practice, Notes &amp; Worksheets</h2>
+<p class="note"><b>Practice only — not official IELTS and not affiliated with the British Council, IDP or Cambridge.</b> All lessons, passages, questions and notes here are original GrammarGiggle material written in our own words, based on the public test format. For official booking, dates, fees and free official preparation, use the <a href="https://www.britishcouncil.org/exam/ielts" target="_blank" rel="noopener">British Council IELTS pages</a> or <a href="https://ielts.org" target="_blank" rel="noopener">ielts.org</a>.</p>
+<div class="ielts-tabs" role="tablist">
+<button onclick="ieltsTab('details',this)">📋 Test Details</button>
+<button onclick="ieltsTab('practice',this)">📝 Practice Tests</button>
+<button onclick="ieltsTab('notes',this)">🗒️ Notes</button>
+<button onclick="ieltsTab('worksheets',this)">✏️ Worksheets</button>
+</div>
+
+<div class="ielts-panel" id="ielts-details">
+<h3>📋 Complete Test Details</h3>
+<p>IELTS tests four skills: <b>Listening, Reading, Writing and Speaking</b>. The full test takes about <b>2 hours 45 minutes</b>. Listening, Reading and Writing are taken in one sitting with no break between them. Speaking is a face-to-face (or video-call) interview with an examiner, usually on the same day or within a few days. Each skill gets a <b>band score from 0 to 9</b> (whole and half bands, e.g. 6.5). Your overall band is the average of the four skills, rounded to the nearest half band (.25 rounds up to the next half, .75 rounds up to the next whole). Results are normally valid for <b>2 years</b>.</p>
+<div class="grid">
+<div class="card"><h3>🎓 IELTS Academic</h3><p>For university study (undergraduate/postgraduate) and professional registration, e.g. doctors and nurses. Reading uses academic texts from books, journals and magazines. Writing Task 1 asks you to describe a chart, graph, table, diagram or process.</p></div>
+<div class="card"><h3>🧳 IELTS General Training</h3><p>For migration, work experience, training programmes and secondary education. Reading uses everyday and workplace texts such as notices, advertisements, handbooks and articles. Writing Task 1 is a letter (formal, semi-formal or informal).</p><p><b>Listening and Speaking are the same in both versions.</b> Reading and Writing differ. Always check which version your university, employer or immigration route requires before booking.</p></div>
+</div>
+<div class="tablewrap"><table class="ielts-table">
+<tr><th>Module</th><th>Time</th><th>Format</th><th>What to expect</th></tr>
+<tr><td><b>🎧 Listening</b></td><td>About 30 min<br>(+ short check/transfer time)</td><td>4 parts, 40 questions</td><td>Part 1: everyday conversation between two people. Part 2: one person talking about an everyday topic. Part 3: academic discussion, up to four people. Part 4: academic lecture. You hear each recording <b>once only</b>. Accents vary. Question types include multiple choice, matching, map/plan labelling, form/note/table completion and sentence completion.</td></tr>
+<tr><td><b>📖 Reading</b></td><td>60 min</td><td>3 sections, 40 questions</td><td>Academic: three long academic passages. General: everyday/work texts, then one longer general text. Question types include multiple choice, True/False/Not Given, Yes/No/Not Given, matching headings, matching information, matching sentence endings, summary/note/table completion and short answers. No extra transfer time — manage your 60 minutes.</td></tr>
+<tr><td><b>✍️ Writing</b></td><td>60 min</td><td>2 tasks</td><td><b>Task 1:</b> at least <b>150 words</b>, about 20 minutes (Academic: describe visual data/process; General: write a letter). <b>Task 2:</b> at least <b>250 words</b>, about 40 minutes — an essay giving your opinion or discussing a problem. <b>Task 2 counts double</b> Task 1 in your Writing band. Writing under the word count loses marks.</td></tr>
+<tr><td><b>🗣️ Speaking</b></td><td>11–14 min</td><td>3 parts</td><td><b>Part 1</b> (4–5 min): questions about you, home, work/study, hobbies. <b>Part 2</b> (3–4 min): a cue card — 1 minute to prepare, then speak 1–2 minutes. <b>Part 3</b> (4–5 min): deeper discussion linked to the Part 2 topic. The examiner records the test for marking quality checks.</td></tr>
+</table></div>
+
+<h3>🏆 Band Scores 0–9 (in simple words)</h3>
+<div class="tablewrap"><table class="ielts-table">
+<tr><th>Band</th><th>Level</th><th>What it means</th></tr>
+<tr><td>9</td><td>Expert</td><td>Full command. Accurate, fluent, complete understanding.</td></tr>
+<tr><td>8</td><td>Very good</td><td>Full command with only occasional slips, even in unfamiliar situations.</td></tr>
+<tr><td>7</td><td>Good</td><td>Good command. Some inaccuracies, but handles detailed reasoning well.</td></tr>
+<tr><td>6</td><td>Competent</td><td>Generally effective, despite some errors and misunderstandings.</td></tr>
+<tr><td>5</td><td>Modest</td><td>Partial command. Gets the general meaning, but makes many mistakes.</td></tr>
+<tr><td>4</td><td>Limited</td><td>Basic competence only in familiar situations; frequent problems.</td></tr>
+<tr><td>3</td><td>Extremely limited</td><td>Understands only the general meaning in very familiar situations.</td></tr>
+<tr><td>2</td><td>Intermittent</td><td>Only isolated words and very short basic phrases.</td></tr>
+<tr><td>1</td><td>Non-user</td><td>Essentially no ability to use the language.</td></tr>
+<tr><td>0</td><td>Did not attempt</td><td>No answers given / test not attempted.</td></tr>
+</table></div>
+<p><b>How Listening/Reading bands work:</b> 40 questions, 1 mark each, converted to a band. As a rough guide (exact marks vary slightly by test version): about <b>16/40 ≈ Band 5</b>, <b>23/40 ≈ Band 6</b>, <b>30/40 ≈ Band 7</b>, <b>35/40 ≈ Band 8</b> in Listening and Academic Reading. General Training Reading needs more correct answers for the same band (about 30/40 ≈ Band 6, 35/40 ≈ Band 7). Writing and Speaking are marked by trained examiners using four equally weighted criteria (see Notes tab).</p>
+<p><b>Typical requirements (always check yours):</b> many universities ask around Band 6.0 overall for undergraduate and 6.5 for postgraduate study, often with no skill below 5.5–6.0. Immigration routes set their own minimums per skill.</p>
+
+<h3>📅 Test Day Tips</h3>
+<div class="grid">
+<div class="card"><h3>Before the test</h3><ul><li>Bring the same ID you booked with; arrive early.</li><li>Know your test centre, timings and whether your test is on computer or paper.</li><li>Sleep well. Do a light review, not a full mock, the day before.</li><li>Plan Speaking day separately if it is on a different date.</li></ul></div>
+<div class="card"><h3>During the test</h3><ul><li>Listening: read questions before each recording; watch for changed answers (“Actually, let's meet on Tuesday instead”).</li><li>Reading: about 20 minutes per passage. Don't get stuck — guess, move on, return if time remains.</li><li>Writing: plan 5 minutes, write Task 2 first if you prefer, leave 3–5 minutes to check spelling and word count.</li><li>Speaking: answer fully, give reasons and examples. It is a conversation, not an interrogation — and the examiner cannot help with vocabulary.</li></ul></div>
+<div class="card"><h3>Common mark-losers</h3><ul><li>Writing fewer than 150/250 words.</li><li>Copying the Writing question word-for-word in your introduction.</li><li>Spelling errors in Listening/Reading answers — spelling must be correct.</li><li>Memorised essays and speeches: examiners recognise them and they score poorly.</li><li>Leaving answers blank: there is no penalty for a wrong guess.</li></ul></div>
+</div>
+</div>
+
+<div class="ielts-panel hidden" id="ielts-practice">
+<h3>📝 Practice Tests</h3>
+<p>Original practice material in IELTS style. Listening practice is transcript-based here: read the transcript once, cover it, then answer from memory — or ask a friend to read it aloud. Scores shown are <b>practice estimates only, not official bands</b>.</p>
+<p><span class="badge" id="ieltsPracticeScore">Practice score: 0 answered</span></p>
+
+<h3>🎧 Listening Practice — Set 1 (Part 1 style: form completion)</h3>
+<div class="card"><p><b>Transcript (read once, then answer):</b> “Receptionist: Good morning, City Sports Centre. Caller: Hi, I'd like to join the swimming classes. Receptionist: Certainly. The adult class is on <b>Wednesday</b> evenings at <b>seven thirty</b>. It costs <b>forty-five pounds</b> for ten weeks. Caller: Can I pay by card? Receptionist: Yes, or in cash at reception. Please bring a <b>swimming cap</b> and a towel. The pool is on <b>Bridge Street</b>, next to the library.”</p>
+<div id="lis1"></div></div>
+
+<h3>🎧 Listening Practice — Set 2 (Part 4 style: lecture)</h3>
+<div class="card"><p><b>Transcript:</b> “Today we look at urban trees. A single mature tree can absorb roughly <b>twenty kilograms</b> of carbon dioxide per year. Trees also cool streets: shaded pavements can be up to <b>five degrees</b> cooler in summer. However, planting is not enough — young trees need regular <b>watering</b> for their first two years, and cities that skip this lose up to <b>half</b> of new trees.”</p>
+<div id="lis2"></div></div>
+
+<h3>📖 Reading Practice — Passage 1 (Academic style)</h3>
+<div class="card"><p><b>Passage:</b> “City libraries now lend more than books. Members can borrow tools, seeds and musical instruments. Librarians say this saves families money and reduces waste, because one drill shared by fifty homes replaces fifty drills bought and rarely used. Some critics worry that lending objects distracts libraries from reading, but surveys show borrowers also take home more books than before.”</p>
+<div id="read1"></div></div>
+
+<h3>📖 Reading Practice — Passage 2 (matching headings + completion)</h3>
+<div class="card"><p><b>Paragraph A:</b> “Sleep helps the brain store memories. Students who sleep well after studying remember more the next day than those who stay up all night.”<br><b>Paragraph B:</b> “Short naps can also help, but long afternoon naps may disturb night sleep and leave people feeling groggy.”<br><b>Paragraph C:</b> “Schools that start later in the morning report better attendance, because teenagers' body clocks shift during puberty.”</p>
+<div id="read2"></div></div>
+
+<h3>✍️ Writing Task 1 (Academic) — chart description</h3>
+<div class="card">
+<p><b>Prompt:</b> The table shows how students in one city travelled to university in 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.</p>
+<div class="tablewrap"><table class="ielts-table"><tr><th>Transport</th><th>2010</th><th>2020</th></tr>
+<tr><td>Bus</td><td>45%</td><td>38%</td></tr><tr><td>Car</td><td>30%</td><td>22%</td></tr>
+<tr><td>Bicycle</td><td>10%</td><td>25%</td></tr><tr><td>Walking</td><td>15%</td><td>15%</td></tr></table></div>
+<p><b>Model structure:</b> 1) Paraphrase the prompt. 2) <b>Overview</b> — the big picture with no numbers (“Overall, bus travel stayed most popular, while cycling grew sharply and car use fell”). 3) Main points with data, grouped logically. 4) Comparisons (higher than, doubled, remained stable). No opinion, no conclusion needed.</p>
+<p>⏱️ Time left: <b id="ieltsTimer1">20:00</b> &nbsp; Words: <b id="ieltsWords1">0</b></p>
+<button onclick="startTimer('ieltsTimer1',20)">Start 20-min Timer</button>
+<textarea id="ieltsEssay1" placeholder="Write your Task 1 answer here (150+ words)..." oninput="countWords2('ieltsEssay1','ieltsWords1')"></textarea></div>
+
+<h3>✍️ Writing Task 2 — essay</h3><div class="card">
 <p><b>Prompt:</b> Some people think children should learn a foreign language at primary school. To what extent do you agree or disagree? Write at least 250 words.</p>
 <p>⏱️ Time left: <b id="ieltsTimer">40:00</b> &nbsp; Words: <b id="ieltsWords">0</b></p>
 <button onclick="startIeltsTimer()">Start 40-min Timer</button>
+<button onclick="newEssayPrompt()">New Task 2 Prompt</button>
+<p id="essayPrompt2"></p>
 <textarea id="ieltsEssay" placeholder="Write your essay here..." oninput="countWords()"></textarea>
-<p><b>Band estimate guidance:</b> Band 6 = ideas clear but errors sometimes block meaning. Band 7 = well organised, range of vocabulary/grammar, errors rarely block meaning. Band 8 = wide range, precise, rare errors. Self-check: Did you answer all parts? Paragraphs with topic sentences? Linking words? Range of sentence types?</p></div>
-<h3>Speaking Topics</h3><div class="card"><p id="speakingTopic">Tap for a topic. Speak for 1–2 minutes.</p>
-<button onclick="nextSpeaking()">New Speaking Topic</button>
-<p>Part 1 style: short answers about you. Part 2 style: talk 1–2 minutes on the topic. Part 3 style: discuss wider ideas.</p></div></section>
+<p><b>Self-check before you finish:</b> Did you answer every part? Clear position throughout? Paragraphs with topic sentences? Examples? Linking words used naturally? Range of sentence types? Spelling checked?</p></div>
+
+<h3>🗣️ Speaking Practice</h3><div class="card">
+<p id="speakingTopic">Tap for a Part 1 question, a Part 2 cue card, or a Part 3 discussion question.</p>
+<button onclick="nextSpeaking(1)">Part 1 Question</button>
+<button onclick="nextSpeaking(2)">Part 2 Cue Card</button>
+<button onclick="nextSpeaking(3)">Part 3 Question</button>
+<p>⏱️ Speaking timer: <b id="speakTimer">0:00</b></p>
+<button onclick="startSpeakTimer(60)">1-min Prep Timer</button>
+<button onclick="startSpeakTimer(120)">2-min Talk Timer</button>
+<p>Part 1: short answers about you (extend with a reason). Part 2: prepare 1 minute, speak 1–2 minutes, cover all cue-card points. Part 3: discuss wider ideas, compare past/future, give balanced views.</p></div>
+</div>
+
+<div class="ielts-panel hidden" id="ielts-notes">
+<h3>🗒️ IELTS Notes (printable)</h3>
+<p>Short, practical notes for revision. Print them or download them as a file.</p>
+<button onclick="printIeltsNotes()">🖨️ Print Notes</button>
+<button onclick="downloadIeltsNotes()">⬇️ Download Notes (.html)</button>
+<div id="ieltsNotesBody">
+<h3>✍️ Writing — the 4 marking criteria (simple version)</h3>
+<ul><li><b>Task response/achievement:</b> answer the actual question, cover all parts, clear position (Task 2) or clear overview (Task 1).</li>
+<li><b>Coherence and cohesion:</b> logical paragraphs, topic sentences, linking words that fit — not forced into every sentence.</li>
+<li><b>Vocabulary:</b> range and precision. Paraphrase the question; avoid repeating the same words; learn collocations (make a decision, heavy traffic).</li>
+<li><b>Grammar:</b> mix sentence types — simple, complex, conditionals, passive where natural. Accuracy matters as much as range.</li></ul>
+<p><b>Band 6 vs 7 in one line:</b> Band 6 ideas are clear but errors sometimes block meaning; Band 7 is well organised with a good range and errors that rarely block meaning.</p>
+
+<h3>🔗 Linking Words Bank</h3>
+<p><b>Adding:</b> furthermore, moreover, in addition, also. <b>Contrast:</b> however, on the other hand, whereas, although. <b>Result:</b> therefore, consequently, as a result. <b>Example:</b> for instance, such as, in particular. <b>Opinion:</b> in my view, I believe, it seems to me. <b>Conclusion:</b> in conclusion, overall, to sum up. Use them naturally — two or three per paragraph is plenty.</p>
+
+<h3>🔄 Paraphrasing</h3>
+<p>Change words <i>and</i> structure: “Many people believe children should learn languages early” → “It is widely argued that foreign languages ought to be taught from a young age.” Synonyms, word-form changes (important → importance), active/passive changes and clause reordering all count. Never copy long phrases from the question.</p>
+
+<h3>📖 Reading Strategies</h3>
+<ul><li>Skim first: title, headings, first/last sentences — get the map of the text.</li><li>Questions usually follow the order of the passage (matching headings/information may not).</li><li><b>True</b> = agrees with the text. <b>False</b> = contradicts the text. <b>Not Given</b> = not mentioned — if you cannot find evidence, it is probably Not Given.</li><li>Answers are paraphrased: look for synonyms, not the same words.</li><li>Watch spelling and word limits (“no more than two words” means exactly that).</li></ul>
+
+<h3>🎧 Listening Traps</h3>
+<ul><li>Answers change: “at five — actually, make it six.” The last version is the answer.</li><li>Distractors: several options are mentioned; only one fits the question.</li><li>Numbers, dates, names and spelling are tested — practise spelling names and writing prices, times and phone numbers.</li><li>Read ahead during pauses and predict the type of answer (a day? a price? a place?).</li></ul>
+
+<h3>🗣️ Speaking Fluency Tips</h3>
+<ul><li>Extend every answer: answer + reason + example. Short answers cap your band.</li><li>Use the Part 2 preparation minute to note keywords, not full sentences.</li><li>Self-correct naturally and keep going; long silences hurt fluency more than small errors.</li><li>Learn topic vocabulary (below) and use it accurately, not as memorised speeches.</li></ul>
+
+<h3>📚 Topic Vocabulary</h3>
+<div class="grid">
+<div class="card"><h3>Education</h3><p>curriculum, compulsory, tuition fees, distance learning, critical thinking, academic achievement, drop out, graduate.</p></div>
+<div class="card"><h3>Environment</h3><p>carbon emissions, renewable energy, deforestation, recycling, sustainable, pollution, climate change, conserve.</p></div>
+<div class="card"><h3>Technology</h3><p>artificial intelligence, social media, screen time, automation, privacy, digital skills, replace jobs, access information.</p></div>
+<div class="card"><h3>Health</h3><p>balanced diet, obesity, mental health, regular exercise, healthcare system, prevent disease, well-being.</p></div>
+<div class="card"><h3>Work</h3><p>job satisfaction, flexible hours, remote work, career prospects, unemployment, salary, promotion, work-life balance.</p></div>
+<div class="card"><h3>Cities &amp; Transport</h3><p>public transport, traffic congestion, housing shortage, urbanisation, infrastructure, commute, pedestrian.</p></div>
+</div>
+</div>
+</div>
+
+<div class="ielts-panel hidden" id="ielts-worksheets">
+<h3>✏️ IELTS Worksheets</h3>
+<p>Do each exercise, then open the answer key to check. Print this page for paper practice.</p>
+<button onclick="window.print()">🖨️ Print Worksheets</button>
+
+<div class="card"><h3>Worksheet 1 — Paraphrasing</h3>
+<p>Rewrite each sentence in your own words:</p>
+<ol><li>Many students find it difficult to manage their time.</li>
+<li>Technology has changed the way people communicate.</li>
+<li>The government should spend more money on public transport.</li>
+<li>Reading books is better than watching television.</li></ol>
+<details><summary>Show sample answers</summary><div class="why">
+1. A large number of learners struggle to organise their schedules effectively.<br>
+2. The way in which people keep in touch has been transformed by technology.<br>
+3. More public funding ought to be invested in buses and trains.<br>
+4. It is argued that books offer greater benefits than TV. <i>(Your wording can differ — meaning must stay the same.)</i></div></details></div>
+
+<div class="card"><h3>Worksheet 2 — True / False / Not Given</h3>
+<p><b>Text:</b> “The city museum opened in 1998. Entry is free for children under twelve, and the museum café serves local food. Last year, over 200,000 people visited.”</p>
+<ol><li>The museum opened more than twenty years ago.</li>
+<li>Children under twelve must pay to enter.</li>
+<li>The café is popular with visitors.</li>
+<li>Visitor numbers increased last year.</li></ol>
+<details><summary>Show answers</summary><div class="why">1. <b>True</b> (1998). 2. <b>False</b> (free). 3. <b>Not Given</b> (popularity not mentioned). 4. <b>Not Given</b> (only last year's total is given).</div></details></div>
+
+<div class="card"><h3>Worksheet 3 — Matching Headings</h3>
+<p>Match each paragraph to a heading: <b>(i)</b> A surprising benefit <b>(ii)</b> A growing problem <b>(iii)</b> A possible solution</p>
+<ol><li>“Traffic in the capital has doubled in ten years, and journeys that took twenty minutes now take an hour.”</li>
+<li>“Charging drivers to enter the city centre, as some cities do, could cut car use and fund better buses.”</li>
+<li>“Interestingly, people who walk to work report better health and lower stress than drivers.”</li></ol>
+<details><summary>Show answers</summary><div class="why">1 → (ii) A growing problem. 2 → (iii) A possible solution. 3 → (i) A surprising benefit.</div></details></div>
+
+<div class="card"><h3>Worksheet 4 — Essay Planning (Task 2)</h3>
+<p><b>Question:</b> Some people prefer to live in a small town, while others prefer a big city. Discuss both views and give your own opinion.</p>
+<p>Plan before writing: your opinion, two ideas for towns, two ideas for cities, one example for each, and your conclusion. Then write 250+ words in 40 minutes using the Writing timer in the Practice tab.</p>
+<details><summary>Show sample plan</summary><div class="why"><b>Opinion:</b> cities offer more, but towns suit families. <b>Towns:</b> quieter, cheaper housing, community. <b>Cities:</b> jobs, universities, transport, entertainment. <b>Examples:</b> a graduate finding work in the capital; parents choosing a town for safety. <b>Conclusion:</b> restate balanced opinion.</div></details></div>
+
+<div class="card"><h3>Worksheet 5 — Speaking Cue Card</h3>
+<p><b>Describe a journey you enjoyed.</b> You should say: where you went, who you went with, what you did, and explain why you enjoyed it.</p>
+<p>Prepare keywords for 1 minute, speak for 2 minutes (use the Speaking timers in the Practice tab), then answer: How has travel changed in your country? Should governments encourage tourism?</p>
+<details><summary>Show useful phrases</summary><div class="why">“I'd like to talk about…”, “What made it special was…”, “Looking back, …”, “On the one hand… on the other hand…”, “In the long term, I think…”</div></details></div>
+
+<div class="card"><h3>Worksheet 6 — Listening Numbers &amp; Spelling</h3>
+<p>Ask a friend to read these aloud, or read once and write from memory: a phone number (07700 900461), a price (£13.50), a date (14 March), a time (quarter past six), and spell the names: <i>Sharma, O'Brien, Nguyen</i>.</p>
+<ol><li>Write the phone number in digits.</li><li>Write the price in pounds and pence.</li><li>Write the date in numbers (day/month).</li><li>Write the time in 24-hour format.</li></ol>
+<details><summary>Show answers</summary><div class="why">1. 07700 900461. 2. Thirteen pounds fifty. 3. 14/03. 4. 18:15. Spelling practice: S-H-A-R-M-A, O-'-B-R-I-E-N, N-G-U-Y-E-N.</div></details></div>
+</div>
+</section>
+
 
 <section id="tenses-game"><h2>🎮 Grammar and Tenses Game</h2>
 <p>Answer tense questions to earn points. Level up as your points grow — higher levels unlock harder questions. 3 lives, streak bonus, progress saved in your browser.</p>
@@ -203,21 +383,85 @@ q[1].forEach((o,i)=>{const btn=document.createElement('button');btn.className='o
 btn.onclick=()=>{const ok=i===q[2];if(ok)gtScore++;btn.className='opt '+(ok?'correct':'wrong');
 b.innerHTML+=`<div class="why">${ok?'✅ Correct!':'❌ Not quite.'} ${q[3]}</div><button onclick="gtI++;showGT()">Next</button>`;};b.appendChild(btn);});}
 // ---------- IELTS ----------
-function ieltsQ(id,opts,ans,why){const box=document.getElementById(id);
-opts.forEach((o,i)=>{const btn=document.createElement('button');btn.className='opt';btn.textContent=o;
-btn.onclick=()=>{btn.className='opt '+(i===ans?'correct':'wrong');
-document.getElementById('ieltsScore').innerHTML=`<div class="why">${i===ans?'✅ Correct.':'❌ Try again.'} ${why} <br><b>Band guide:</b> most answers right with evidence = around Band 7 practice level; half right = around Band 6. Estimate only, not official.</div>`;};
-box.appendChild(btn);});}
-ieltsQ('ieltsQ1',["making libraries bigger","saving money and reducing waste","selling more drills"],1,"The passage says it saves families money and reduces waste.");
-ieltsQ('ieltsQ2',["True","False","Not Given"],2,"Charges are never mentioned, so Not Given.");
-let ieltsInt=null;
-function startIeltsTimer(){let s=40*60;clearInterval(ieltsInt);
-ieltsInt=setInterval(()=>{s--;const m=String(Math.floor(s/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');
-document.getElementById('ieltsTimer').textContent=m+':'+ss;if(s<=0){clearInterval(ieltsInt);alert('Time up! Check your word count and plan.');}},1000);}
-function countWords(){const t=document.getElementById('ieltsEssay').value.trim();
-document.getElementById('ieltsWords').textContent=t?t.split(/\s+/).length:0;}
-const SPEAK=["Describe a skill you want to learn.","Describe a place you visited and liked.","Should children learn languages early? Why?","Describe a book or film that influenced you.","How has technology changed study habits?"];
-function nextSpeaking(){document.getElementById('speakingTopic').textContent=SPEAK[Math.floor(Math.random()*SPEAK.length)];}
+function ieltsTab(name,btn){document.querySelectorAll('.ielts-panel').forEach(p=>p.classList.add('hidden'));
+document.getElementById('ielts-'+name).classList.remove('hidden');
+document.querySelectorAll('.ielts-tabs button').forEach(b=>b.classList.remove('active'));
+if(btn)btn.classList.add('active');}
+let ieltsAnswered=0,ieltsCorrect=0;
+function ieltsRenderScore(){const el=document.getElementById('ieltsPracticeScore');if(!el)return;
+let est='';if(ieltsAnswered>=4){const r=ieltsCorrect/ieltsAnswered;
+est=r>=0.85?' · practice level around Band 7+':r>=0.6?' · practice level around Band 6':r>=0.4?' · practice level around Band 5':' · keep practising, around Band 4-5';
+est+=' (estimate only, not official)';}
+el.textContent=`Practice score: ${ieltsCorrect}/${ieltsAnswered} correct${est}`;}
+function ieltsSet(id,qs){const box=document.getElementById(id);if(!box)return;
+qs.forEach((q,qi)=>{const p=document.createElement('p');p.innerHTML=`<b>Q${qi+1}.</b> ${q[0]}`;box.appendChild(p);
+let done=false;
+q[1].forEach((o,i)=>{const btn=document.createElement('button');btn.className='opt';btn.textContent=o;
+btn.onclick=()=>{if(done)return;done=true;ieltsAnswered++;const ok=i===q[2];if(ok)ieltsCorrect++;
+btn.className='opt '+(ok?'correct':'wrong');
+const d=document.createElement('div');d.className='why';
+d.innerHTML=`${ok?'✅ Correct.':'❌ Not quite.'} ${q[3]}`;box.appendChild(d);ieltsRenderScore();};
+box.appendChild(btn);});});}
+ieltsSet('lis1',[
+["On which day is the adult swimming class?",["Tuesday","Wednesday","Friday"],1,"The receptionist says Wednesday evenings."],
+["What time does the class start?",["7:00","7:30","8:30"],1,"Seven thirty."],
+["How much do ten weeks cost?",["£35","£45","£55"],1,"Forty-five pounds."],
+["What must you bring?",["A swimming cap and towel","Your own locker","A medical certificate"],0,"A swimming cap and a towel."],
+["Where is the pool?",["Bridge Street, next to the library","High Street, next to the station","Bridge Street, next to the market"],0,"Bridge Street, next to the library."]]);
+ieltsSet('lis2',[
+["How much CO₂ can one mature tree absorb per year?",["About 2 kg","About 20 kg","About 200 kg"],1,"Roughly twenty kilograms."],
+["How much cooler can shaded pavements be?",["Up to 1 degree","Up to 5 degrees","Up to 15 degrees"],1,"Up to five degrees cooler."],
+["What do young trees need for two years?",["Regular watering","Fertiliser every week","Protection from birds"],0,"Regular watering."],
+["How many new trees can cities lose without this care?",["Up to a quarter","Up to half","Almost all"],1,"Up to half."]]);
+ieltsSet('read1',[
+["According to the passage, sharing tools mainly helps by…",["making libraries bigger","saving money and reducing waste","selling more drills"],1,"The passage says it saves families money and reduces waste."],
+["True / False / Not Given: “Libraries charge members for borrowing seeds.”",["True","False","Not Given"],2,"Charges are never mentioned, so Not Given."],
+["True / False / Not Given: “Critics say lending objects distracts libraries from reading.”",["True","False","Not Given"],0,"The passage says some critics worry about exactly this."],
+["What do surveys show about borrowers?",["They borrow fewer books","They take home more books than before","They stop visiting libraries"],1,"Borrowers also take home more books than before."]]);
+ieltsSet('read2',[
+["Which heading fits Paragraph A?",["Naps and their risks","Sleep and memory","Later school starts"],1,"Paragraph A is about sleep helping memory."],
+["Which heading fits Paragraph B?",["Naps and their risks","Sleep and memory","Later school starts"],0,"Paragraph B warns long naps can disturb night sleep."],
+["Which heading fits Paragraph C?",["Naps and their risks","Sleep and memory","Later school starts"],2,"Paragraph C is about schools starting later."],
+["Complete: Teenagers' ___ shift during puberty.",["body clocks","study habits","appetites"],0,"The text says teenagers' body clocks shift."]]);
+let ieltsTimers={};
+function startTimer(id,mins){let s=mins*60;clearInterval(ieltsTimers[id]);
+const el=document.getElementById(id);
+const tick=()=>{const m=String(Math.floor(s/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');
+el.textContent=m+':'+ss;};
+tick();
+ieltsTimers[id]=setInterval(()=>{s--;if(s<0){clearInterval(ieltsTimers[id]);el.textContent='0:00';
+alert('Time up! Check your word count and plan.');return;}tick();},1000);}
+function startIeltsTimer(){startTimer('ieltsTimer',40);}
+function countWords2(ta,out){const t=document.getElementById(ta).value.trim();
+document.getElementById(out).textContent=t?t.split(/\s+/).length:0;}
+function countWords(){countWords2('ieltsEssay','ieltsWords');}
+const ESSAY_PROMPTS=[
+"Some people think university education should be free for all students. To what extent do you agree or disagree?",
+"Many people believe social media does more harm than good. Discuss both views and give your own opinion.",
+"In many countries, plastic waste is a serious problem. What are the causes and what solutions can you suggest?",
+"Some people prefer to work for the same company all their lives, while others change jobs often. Discuss both views and give your own opinion.",
+"Children today spend too much time on screens. To what extent do you agree or disagree?"];
+function newEssayPrompt(){document.getElementById('essayPrompt2').innerHTML=
+'<b>New prompt:</b> '+ESSAY_PROMPTS[Math.floor(Math.random()*ESSAY_PROMPTS.length)]+' Write at least 250 words.';}
+const SPEAK1=["Where are you from, and what do you like about your hometown?","Do you work or are you a student? What do you enjoy about it?","How do you usually spend your weekends?","Do you prefer reading books or watching films? Why?","How often do you use public transport?"];
+const SPEAK2=["Describe a skill you want to learn. Say what it is, why you want to learn it, how you would learn it, and how it would help you.","Describe a place you visited and liked. Say where it is, when you went, what you did there, and why you liked it.","Describe a book or film that influenced you. Say what it is about, when you read/saw it, and how it influenced you.","Describe a person who has helped you. Say who they are, how you know them, how they helped you, and how you felt.","Describe a journey you enjoyed. Say where you went, who with, what you did, and why you enjoyed it."];
+const SPEAK3=["Should children learn foreign languages at an early age? Why or why not?","How has technology changed study habits in your country?","Do you think cities will become better or worse places to live in the future?","What are the advantages and disadvantages of working from home?","How can governments encourage people to live healthier lives?"];
+function nextSpeaking(part){const list=part===1?SPEAK1:part===2?SPEAK2:SPEAK3;
+document.getElementById('speakingTopic').innerHTML=`<b>Part ${part}:</b> `+list[Math.floor(Math.random()*list.length)];}
+function startSpeakTimer(secs){let s=secs;clearInterval(ieltsTimers.speak);
+const el=document.getElementById('speakTimer');
+const tick=()=>{el.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};tick();
+ieltsTimers.speak=setInterval(()=>{s--;if(s<0){clearInterval(ieltsTimers.speak);el.textContent='0:00';
+alert('Speaking time finished.');return;}tick();},1000);}
+function printIeltsNotes(){const w=window.open('','_blank');
+w.document.write('<html><head><title>GrammarGiggle IELTS Notes</title></head><body>'+
+document.getElementById('ieltsNotesBody').innerHTML+'</body></html>');
+w.document.close();w.focus();w.print();}
+function downloadIeltsNotes(){const html='<!DOCTYPE html><html><head><meta charset="UTF-8"><title>GrammarGiggle IELTS Notes</title></head><body><h1>GrammarGiggle IELTS Notes</h1><p>Practice notes only — not official IELTS material.</p>'+
+document.getElementById('ieltsNotesBody').innerHTML+'</body></html>';
+const a=document.createElement('a');
+a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+a.download='grammargiggle-ielts-notes.html';a.click();URL.revokeObjectURL(a.href);}
 // ---------- Tenses Game ----------
 const LEVELS=[[0,"Level 1 · Beginner"],[50,"Level 2 · Explorer"],[120,"Level 3 · Challenger"],[220,"Level 4 · Grammar Hero"],[360,"Level 5 · Tense Master"]];
 function levelFor(p){let l=0;LEVELS.forEach((x,i)=>{if(p>=x[0])l=i;});return l;}
